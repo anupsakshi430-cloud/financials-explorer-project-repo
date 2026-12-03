@@ -1,1 +1,1 @@
-# financials-explorer-project-repo
+# Financial_Data_Explorer
